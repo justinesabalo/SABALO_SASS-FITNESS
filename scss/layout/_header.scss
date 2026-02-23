@@ -1,0 +1,25 @@
+@use "../abstract/" as *;
+@use "../base/" as *;
+
+.header{
+    padding: 3rem 0;
+    &_wrapper{
+        @include between;
+    }
+    &_logo{
+        a > h4{
+        font-size: clamp(1.5rem, 5vw, 1.5rem);
+        color: $clr--dark;
+        }
+    }
+    &_nav{
+        ul{
+        display: flex;
+        align-items: center;
+        gap: 3rem;
+        li a{
+            font-weight: 600;
+            }
+        }
+    }
+}
